@@ -1,0 +1,12 @@
+node_modules
+dist
+.DS_Store
+*.local
+.env
+.env.*
+!.env.example
+public/api/clave.php
+
+# Copia anterior, con su propio Git y dependencias pesadas
+proyecto_viejo
+*.zip

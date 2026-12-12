@@ -1,0 +1,9 @@
+Options -MultiViews
+RewriteEngine On
+RewriteBase /
+SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1
+RewriteRule ^index\.html$ - [L]
+RewriteRule ^assets/ - [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /index.html [L]

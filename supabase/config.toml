@@ -1,0 +1,7 @@
+project_id = "contact2me"
+
+[functions.ia]
+verify_jwt = true
+
+[functions.visita]
+verify_jwt = false

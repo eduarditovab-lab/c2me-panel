@@ -1,0 +1,134 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Length 584 >>
+stream
+BT /F2 16 Tf 48 750 Td (c2-me.app) Tj ET
+BT /F1 11 Tf 48 724 Td (Ultimos cambios revisados) Tj ET
+BT /F1 11 Tf 48 708 Td (9 de diciembre de 2026) Tj ET
+BT /F1 11 Tf 48 682 Td (Esta revision no cambio codigo. Solo mira lo que ya quedo.) Tj ET
+BT /F1 11 Tf 48 666 Td (El sitio armado esta en dist, del 8 de diciembre de 2026, 7:47 p. m.) Tj ET
+BT /F1 11 Tf 48 650 Td (Archivos: index-XgsbSaj-.js e index-DpCme9X3.css.) Tj ET
+BT /F1 11 Tf 48 634 Td (No hizo falta usar el token de Supabase.) Tj ET
+BT /F1 11 Tf 48 618 Td (Las claves ya estan en el .env y no se copian en este PDF.) Tj ET
+endstream
+endobj
+4 0 obj
+<< /Length 1716 >>
+stream
+BT /F2 16 Tf 48 750 Td (1. Planes y tokens) Tj ET
+BT /F1 11 Tf 48 724 Td (Lo pidio Jose para el administrador, no para cada cliente.) Tj ET
+BT /F1 11 Tf 48 708 Td (Pantalla nueva: Planes y tokens, ruta /app/planes.) Tj ET
+BT /F1 11 Tf 48 692 Td (Se abre desde Cuentas, el Tablero y el menu de Cuenta.) Tj ET
+BT /F1 11 Tf 48 676 Td (Solo entra el administrador. Los planes de cliente no la editan.) Tj ET
+BT /F1 11 Tf 48 660 Td (En la tabla de los 4 planes se puede cambiar:) Tj ET
+BT /F1 11 Tf 48 644 Td (- monto y periodo del precio) Tj ET
+BT /F1 11 Tf 48 628 Td (- tokens de referencia) Tj ET
+BT /F1 11 Tf 48 612 Td (- maximo de landings) Tj ET
+BT /F1 11 Tf 48 596 Td (- descripcion, resumen y lo que incluye cada plan) Tj ET
+BT /F1 11 Tf 48 580 Td (Se puede agregar o quitar un detalle, y marcar si va incluido.) Tj ET
+BT /F1 11 Tf 48 564 Td (Valores iniciales:) Tj ET
+BT /F1 11 Tf 48 548 Td (- Demo: gratis, 15 dias, 1 landing, 100 000 tokens) Tj ET
+BT /F1 11 Tf 48 532 Td (- Basic: 1 dolar al mes, 2 landings, 300 000 tokens) Tj ET
+BT /F1 11 Tf 48 516 Td (- Pro: 3 dolares al mes, 5 landings, 500 000 tokens) Tj ET
+BT /F1 11 Tf 48 500 Td (- Premium: 5 dolares al mes, 10 landings, 1 000 000 tokens) Tj ET
+BT /F1 11 Tf 48 484 Td (Esos tokens son referencia. Las cuentas no se restringen todavia.) Tj ET
+BT /F1 11 Tf 48 468 Td (Otra tabla lista cada cliente: plan, cupo, gastados y landings.) Tj ET
+BT /F1 11 Tf 48 452 Td (Se guarda en Supabase, tabla ajustes, clave planes_config.) Tj ET
+BT /F1 11 Tf 48 436 Td (No hay tabla nueva. Escribe solo el administrador.) Tj ET
+BT /F1 11 Tf 48 420 Td (Restaurar valores devuelve esos numeros.) Tj ET
+BT /F1 11 Tf 48 404 Td (Suscripciones muestra lo que se guardo.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Length 943 >>
+stream
+BT /F2 16 Tf 48 750 Td (2. Portadas de Educacion) Tj ET
+BT /F1 11 Tf 48 724 Td (Jose pidio la miniatura de YouTube al pegar el enlace.) Tj ET
+BT /F1 11 Tf 48 708 Td (La tarjeta del curso ahora hace esto:) Tj ET
+BT /F1 11 Tf 48 692 Td (- YouTube: miniatura mqdefault. Si falla, hqdefault.) Tj ET
+BT /F1 11 Tf 48 676 Td (- Vimeo: miniatura de vumbnail.) Tj ET
+BT /F1 11 Tf 48 660 Td (- Archivo subido: un fotograma del video.) Tj ET
+BT /F1 11 Tf 48 644 Td (- Sin enlace: sigue el texto Sin video.) Tj ET
+BT /F1 11 Tf 48 628 Td (Vision de Marketing e Introduccion a las Cripto tienen 0 lecciones.) Tj ET
+BT /F1 11 Tf 48 612 Td (Esas dos no pueden mostrar portada hasta guardar un enlace.) Tj ET
+BT /F1 11 Tf 48 596 Td (Curso de Pixels tiene 1 leccion. Con enlace de YouTube, la tarjeta) Tj ET
+BT /F1 11 Tf 48 580 Td (puede mostrar esa miniatura.) Tj ET
+BT /F1 11 Tf 48 564 Td (Esto ya esta en dist: video-tNIxe0L-.js y Academy-lmyJQ9jT.js.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Length 927 >>
+stream
+BT /F2 16 Tf 48 750 Td (3. Pantalla blanca al abrir un video) Tj ET
+BT /F1 11 Tf 48 724 Td (Las fotos del telefono son de la 1:40 p. m. del 8 de diciembre.) Tj ET
+BT /F1 11 Tf 48 708 Td (El dist con estos cambios es de las 7:47 p. m. de ese dia.) Tj ET
+BT /F1 11 Tf 48 692 Td (Esas fotos son del sitio anterior, antes de este build.) Tj ET
+BT /F1 11 Tf 48 676 Td (En el codigo de ahora, un curso sin enlace no deja la pagina en blanco.) Tj ET
+BT /F1 11 Tf 48 660 Td (Al administrador le dice: Pega un enlace de YouTube o Vimeo.) Tj ET
+BT /F1 11 Tf 48 644 Td (A las demas cuentas: Este curso todavia no tiene videos disponibles.) Tj ET
+BT /F1 11 Tf 48 628 Td (Ese aviso es el mismo para el admin y para los otros planes.) Tj ET
+BT /F1 11 Tf 48 612 Td (No vi un parche aparte para un fallo que pinte toda la pagina de blanco.) Tj ET
+BT /F1 11 Tf 48 596 Td (Si despues de subir dist sigue en blanco, hay que ver la consola.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Length 637 >>
+stream
+BT /F2 16 Tf 48 750 Td (4. Para cerrar) Tj ET
+BT /F1 11 Tf 48 724 Td (Hay que subir la carpeta dist. Si no, c2-me.app sigue igual.) Tj ET
+BT /F1 11 Tf 48 708 Td (planes.js se volvio a guardar el 9 de diciembre a las 6:13 p. m.) Tj ET
+BT /F1 11 Tf 48 692 Td (Eso fue despues del build. Los numeros coinciden con el dist.) Tj ET
+BT /F1 11 Tf 48 676 Td (Esa ultima guardada no esta recompilada.) Tj ET
+BT /F1 11 Tf 48 660 Td (Los avisos no cambiaron: solo el administrador los publica.) Tj ET
+BT /F1 11 Tf 48 644 Td (Nadie queda bloqueado por quedarse sin tokens.) Tj ET
+BT /F1 11 Tf 48 628 Td (Siguen siendo un numero de referencia.) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 13 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 3 0 R >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 13 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+10 0 obj
+<< /Type /Page /Parent 13 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 5 0 R >>
+endobj
+11 0 obj
+<< /Type /Page /Parent 13 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 6 0 R >>
+endobj
+12 0 obj
+<< /Type /Page /Parent 13 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 7 0 R >>
+endobj
+13 0 obj
+<< /Type /Pages /Count 5 /Kids [8 0 R 9 0 R 10 0 R 11 0 R 12 0 R] >>
+endobj
+14 0 obj
+<< /Type /Catalog /Pages 13 0 R >>
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000789 00000 n 
+0000002557 00000 n 
+0000003551 00000 n 
+0000004529 00000 n 
+0000005217 00000 n 
+0000005354 00000 n 
+0000005491 00000 n 
+0000005629 00000 n 
+0000005767 00000 n 
+0000005905 00000 n 
+0000005990 00000 n 
+trailer << /Size 15 /Root 14 0 R >>
+startxref
+6041
+%%EOF
